@@ -1,4 +1,4 @@
-# MSC Virtual Prototype
+# MSC Prototype
 
 This package contains a deterministic virtual-time prototype aligned with the CPN lifecycle for Mobile-Aware Sharded Smart Contracts (MSC).
 
